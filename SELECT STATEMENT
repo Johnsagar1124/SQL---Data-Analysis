@@ -1,0 +1,35 @@
+SQL SELECT – Practice Questions
+Use your existing employee_demographics, employee_salary, and parks_departments tables.
+Beginner level – 15 questions
+    1. Display all columns from employee_demographics.
+    2. Display all columns from employee_salary.
+    3. Display all columns from parks_departments.
+    4. Display only first_name from employee_demographics.
+    5. Display only last_name from employee_demographics.
+    6. Display first_name and last_name from employee_demographics.
+    7. Display employee_id and age from employee_demographics.
+    8. Display first_name, gender, and birth_date from employee_demographics.
+    9. Display first_name and salary from employee_salary.
+    10. Display occupation from employee_salary.
+    11. Display department_id and department_name from parks_departments.
+    12. Display first_name, last_name, and occupation from employee_salary.
+    13. Display employee_id, first_name, and salary from employee_salary.
+    14. Display first_name, last_name, age, and gender from employee_demographics.
+    15. Display first_name, occupation, salary, and dept_id from employee_salary.
+Intermediate level – 10 questions
+    16. Display first_name with the column alias Employee_Name.
+    17. Display last_name with the column alias Surname.
+    18. Display salary with the column alias Monthly_Salary.
+    19. Display first_name and last_name as a single column called Full_Name (use CONCAT).
+    20. Display first_name and age with aliases Name and Employee_Age.
+    21. Display salary and calculate annual salary assuming the stored salary is monthly.
+    22. Display first_name and calculate age after 5 years.
+    23. Display first_name and calculate salary after a 10% increase.
+    24. Display first_name and salary with an additional column showing salary plus 5000.
+    25. Display employee names in uppercase using UPPER().
+Advanced SELECT expressions – 5 questions
+    26. Display employee names in lowercase using LOWER().
+    27. Display the length of each employee's first name using LENGTH().
+    28. Display employee names and their birth year using YEAR().
+    29. Display employee names and their salary multiplied by 12.
+    30. Display employee names and their salary divided by 12.
