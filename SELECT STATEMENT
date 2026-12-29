@@ -1,35 +1,101 @@
-SQL SELECT – Practice Questions
-Use your existing employee_demographics, employee_salary, and parks_departments tables.
-Beginner level – 15 questions
-    1. Display all columns from employee_demographics.
-    2. Display all columns from employee_salary.
-    3. Display all columns from parks_departments.
-    4. Display only first_name from employee_demographics.
-    5. Display only last_name from employee_demographics.
-    6. Display first_name and last_name from employee_demographics.
-    7. Display employee_id and age from employee_demographics.
-    8. Display first_name, gender, and birth_date from employee_demographics.
-    9. Display first_name and salary from employee_salary.
-    10. Display occupation from employee_salary.
-    11. Display department_id and department_name from parks_departments.
-    12. Display first_name, last_name, and occupation from employee_salary.
-    13. Display employee_id, first_name, and salary from employee_salary.
-    14. Display first_name, last_name, age, and gender from employee_demographics.
-    15. Display first_name, occupation, salary, and dept_id from employee_salary.
-Intermediate level – 10 questions
+--Beginner level – 15 questions
+1. Display all columns from employee_demographics.
+select * from employee_demographics;
+
+2. Display all columns from employee_salary.
+select * from employee_salary;
+
+3. Display all columns from parks_departments.
+select * from parks_departments;
+
+4. Display only first_name from employee_demographics.
+select first_name from employee_demographics;
+
+5. Display only last_name from employee_demographics.
+select last_name from employee_demographics;
+
+6. Display first_name and last_name from employee_demographics.
+select first_name, last_name from employee_demographics;
+
+7. Display employee_id and age from employee_demographics.
+select employee_id, age from employee_demographics;
+
+8. Display first_name, gender, and birth_date from employee_demographics.
+select first_name, gender, birth_date from employee_demographics;
+
+9. Display first_name and salary from employee_salary.
+select first_name, salary from employee_salary;
+
+10. Display occupation from employee_salary.
+select occupation from employee_salary;
+
+11. Display department_id and department_name from parks_departments.
+select department_id, department_name from parks_departments;
+
+12. Display first_name, last_name, and occupation from employee_salary.
+select first_name, last_name,occupation from employee_salary;
+
+13. Display employee_id, first_name, and salary from employee_salary.
+select employee_id, first_name, salary from employee_salary;
+
+14. Display first_name, last_name, age, and gender from employee_demographics.
+select first_name, last_name, age, gender from employee_demographics;
+
+15. Display first_name, occupation, salary, and dept_id from employee_salary.
+select first_name, occupation, salary, dept_id from employee_salary;
+
+--Intermediate level – 10 questions
     16. Display first_name with the column alias Employee_Name.
+	SELECT first_name FROM employee_demographics;
+
     17. Display last_name with the column alias Surname.
+	select last_name as Surname FROM employee_demographics;
+
     18. Display salary with the column alias Monthly_Salary.
+	select salary as Monthly_Salary FROM employee_salary;
+
     19. Display first_name and last_name as a single column called Full_Name (use CONCAT).
+	SELECT CONCAT(first_name, ' ', last_name) AS Full_Name FROM employee_demographics;
+
     20. Display first_name and age with aliases Name and Employee_Age.
+	select first_name as Name, age as Employee_Age from employee_demographics;
+
     21. Display salary and calculate annual salary assuming the stored salary is monthly.
+	select salary, salary*12 as Annual_Salary from employee_salary;
+
     22. Display first_name and calculate age after 5 years.
+	select first_name, age, age+5 as After_5_years from employee_demographics;
+
     23. Display first_name and calculate salary after a 10% increase.
+	select first_name, salary, salary*1.10 AS Increased_Salary from employee_salary;
+
     24. Display first_name and salary with an additional column showing salary plus 5000.
+	select first_name, salary, salary+5000 AS Updated_Salary from employee_salary;
+
     25. Display employee names in uppercase using UPPER().
-Advanced SELECT expressions – 5 questions
-    26. Display employee names in lowercase using LOWER().
-    27. Display the length of each employee's first name using LENGTH().
-    28. Display employee names and their birth year using YEAR().
-    29. Display employee names and their salary multiplied by 12.
-    30. Display employee names and their salary divided by 12.
+	SELECT UPPER(first_name) AS Uppercase_Name FROM employee_demographics;
+	
+--Advanced SELECT expressions – 5 questions
+    --26. Display employee names in lowercase using LOWER().
+	SELECT LOWER(first_name) AS Lowercase_Name FROM employee_demographics;
+
+    --27. Display the length of each employee's first name using LENGTH().
+	select LEN(first_name) AS Length_of_FirstName from employee_demographics;
+
+    --28. Display employee names and their birth year using YEAR().
+	select first_name, last_name, birth_date, LEFT(birth_date,4) AS Birth_Year from employee_demographics;
+
+	SELECT CONCAT(first_name, ' ', last_name) AS Full_Name, LEFT(birth_date,4) AS Birth_Year FROM employee_demographics;
+
+    --29. Display employee names and their salary multiplied by 12.
+	SELECT first_name, last_name, salary, salary*12 AS Annual_Salary from employee_salary;
+
+	--30. Display employee names and their salary divided by 12.
+	SELECT first_name, last_name, salary, salary/12.0 AS Monthly_Salary from employee_salary;
+
+	---31. Display employee names as Capitalized names.
+	SELECT
+	UPPER(LEFT(first_name,1))
+	+
+	LOWER(SUBSTRING(first_name,2, LEN(first_name))) AS Capitalized_Name
+	FROM employee_demographics;
