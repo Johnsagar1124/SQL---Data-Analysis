@@ -30,6 +30,7 @@ CREATE TABLE employee_salary (
 INSERT INTO employee_demographics (employee_id, first_name, last_name, age, gender, birth_date)
 VALUES
 (1,'Leslie', 'Knope', 44, 'Female','1979-09-25'),
+(2, 'John', 'Sagar', 35, 'Male', '1990-11-06'),
 (3,'Tom', 'Haverford', 36, 'Male', '1987-03-04'),
 (4, 'April', 'Ludgate', 29, 'Female', '1994-03-27'),
 (5, 'Jerry', 'Gergich', 61, 'Male', '1962-08-28'),
