@@ -1,0 +1,51 @@
+Level 1 – Beginner
+Focus: =, >, <, >=, <=, <>
+1. Display employees whose gender is Male.
+2. Display employees whose gender is Female.
+3. Find the employee whose first_name is Leslie.
+4. Find employees whose age is greater than 40.
+5. Find employees whose age is less than 35.
+6. Find employees whose salary is equal to 50000.
+7. Find employees whose salary is greater than 60000.
+8. Find employees whose salary is less than 30000.
+9. Find employees whose age is greater than or equal to 40.
+10. Find employees whose age is not equal to 35.
+Level 2 – Intermediate
+Focus: AND, OR, BETWEEN, IN, NOT IN
+11. Find female employees whose age is greater than 30.
+12. Find male employees whose age is less than 40.
+13. Find employees whose salary is greater than 50000 and less than 80000.
+14. Find employees whose age is between 30 and 40.
+15. Find employees whose salary is either 50000, 60000, or 70000.
+16. Find employees whose employee_id is either 1, 5, or 10.
+17. Find employees who are not female.
+18. Find employees whose department ID is 1 or 3.
+19. Find employees whose age is 35 and gender is Male.
+20. Find employees whose salary is greater than 70000 or age is greater than 50.
+Level 3 – Advanced
+Focus: LIKE, NOT LIKE, IS NULL, IS NOT NULL, combined conditions.
+21. Find employees whose first_name starts with the letter A.
+22. Find employees whose first_name ends with the letter n.
+23. Find employees whose first_name contains the letter a.
+24. Find employees whose last_name starts with the letter M.
+25. Find employees whose first_name has exactly four characters.
+26. Find employees whose department ID is NULL.
+27. Find employees whose department ID is NOT NULL.
+28. Find employees whose salary is between 50000 and 80000 and gender is Male.
+29. Find employees whose first_name starts with A or J and whose age is greater than 30.
+30. Find employees whose salary is greater than 50000 but whose department ID is not 1.
+
+Quick reference – WHERE operators
+Operator	Meaning	Example
+=	Equal	age = 35
+>	Greater than	age > 35
+<	Less than	age < 35
+>=	Greater or equal	age >= 35
+<=	Less or equal	age <= 35
+<>	Not equal	age <> 35
+AND	Both conditions	age > 30 AND age < 40
+OR	Either condition	age = 30 OR age = 40
+BETWEEN	Range	age BETWEEN 30 AND 40
+IN	Multiple values	age IN (30, 35, 40)
+LIKE	Pattern matching	first_name LIKE 'A%'
+IS NULL	Missing value	dept_id IS NULL
