@@ -142,8 +142,10 @@ SELECT * FROM employee_demographics
 WHERE (first_name LIKE 'A%' OR first_name LIKE 'J%') AND age>30;
 
 --30. Find employees whose salary is greater than 50000 but whose department ID is not 1.
-SELECT * FROM employee_salary
-WHERE salary>50000 AND dept_id <> 1;
+SELECT *
+FROM employee_salary
+WHERE salary > 50000
+AND (dept_id <> 1 OR dept_id IS NULL);
 
 ----------------------------------------------------------------------------------------------------------------------------------------=
 
