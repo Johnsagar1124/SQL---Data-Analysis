@@ -1,0 +1,18 @@
+1. GROUP BY – Grouping records
+GROUP BY combines rows that have the same value in a particular column into groups.
+
+It is commonly used with aggregate functions such as:
+- COUNT() – Counts records.
+- SUM() – Calculates total.
+- AVG() – Calculates average.
+- MAX() – Finds the highest value.
+- MIN() – Finds the lowest value.
+
+2. ORDER BY – Sorting records
+ORDER BY sorts your query results in ascending or descending order.
+
+There are two main options:
+Keyword	Meaning
+ASC	Ascending order (smallest to largest)
+DESC	Descending order (largest to smallest)
+
